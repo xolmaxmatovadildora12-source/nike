@@ -234,7 +234,7 @@ const films = [
     image: "https://picsum.photos/id/120/300/300"
   },
 
-  // 21–50 (same structure)
+  
 ];
 
 
@@ -285,13 +285,3 @@ while (i < films.length) {
 
 
 
-//     id: 1,
-//     title: "Wireless Mouse",
-//     price: 25,
-//     category: "Electronics",
-//     stock: 120,
-//     rating: 4.5,
-//     brand: "Logitech",
-//     isAvailable: true,
-//     image: "https://picsum.photos/id/101/300/300"
-//   },
