@@ -10,17 +10,7 @@ const films = [
     isAvailable: true,
     image: "https://picsum.photos/id/101/300/300"
   },
-    {
-    id: 1,
-    title: "Wireless Mouse",
-    price: 25,
-    category: "Electronics",
-    stock: 120,
-    rating: 4.5,
-    brand: "Logitech",
-    isAvailable: true,
-    image: "https://picsum.photos/id/101/300/300"
-  },
+    
   {
     id: 2,
     title: "Mechanical Keyboard",
@@ -233,8 +223,18 @@ const films = [
     isAvailable: true,
     image: "https://picsum.photos/id/120/300/300"
   },
+  {
+    id: 21,
+    title: "T-Shirt",
+    price: 20,
+    category: "Fashion",
+    stock: 200,
+    rating: 4.2,
+    brand: "Puma",
+    isAvailable: true,
+    image: "https://picsum.photos/id/115/300/300"
+  }
 
-  
 ];
 
 
